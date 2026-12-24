@@ -1,0 +1,37 @@
+# Rebuilds the test site from the live site's public files, every three hours and on demand.
+# To try a change: push a built site (the dist folder's files) to a branch named "try", then run this.
+# While "try" exists it is shown instead of the live copy. Delete the branch to go back.
+name: Refresh Test Site
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the test copy
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/$GITHUB_REPOSITORY.git" try >/dev/null; then
+            git clone -q --depth 1 -b try "https://github.com/$GITHUB_REPOSITORY.git" ../built; echo "Showing the try branch"
+          else
+            git clone -q --depth 1 https://github.com/Catholiceventshub/Catholiceventshub.github.io.git ../built; echo "Showing the live copy"
+          fi
+          python3 make_test_copy.py ../built _site "catholiceventshub.github.io/${GITHUB_REPOSITORY#*/}/"
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4
