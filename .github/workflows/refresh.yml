@@ -1,12 +1,19 @@
-# Rebuilds the test site from the live site's public files, every three hours and on demand.
-# To try a change: push a built site (the dist folder's files) to a branch named "try", then run this.
-# While "try" exists it is shown instead of the live copy. Delete the branch to go back.
+# Rebuilds the test site from the live site's public files.
+# Checks every 20 minutes and redeploys only when the live site or the "try" branch changed,
+# so new bulletins reach the test site soon after they go live.
+#
+# To try a change, push it to a branch named "try", then run this workflow (or wait for the next check):
+#   - Preferred: an "overlay/" folder holding only the built files your change touches
+#     (python3 overlay.py make <changed dist> <main dist> overlay). They are laid over a fresh live copy,
+#     and the hub page keeps the live site's bulletin data, so the test site stays current.
+#   - Or a whole built site (the dist folder's files) at the top of the branch. That copy is frozen.
+# Delete the "try" branch to go back to a plain copy of the live site.
 name: Refresh Test Site
 on:
   push:
-    branches: [main]
+    branches: [main, try]
   schedule:
-    - cron: '23 */3 * * *'
+    - cron: '*/20 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,15 +30,37 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - name: Make the test copy
+      - id: check
+        name: Anything new?
         run: |
+          LIVE=$(git ls-remote https://github.com/Catholiceventshub/Catholiceventshub.github.io.git HEAD | cut -f1)
+          TRY=$(git ls-remote "https://github.com/$GITHUB_REPOSITORY.git" refs/heads/try | cut -f1)
+          MAIN=$(git ls-remote "https://github.com/$GITHUB_REPOSITORY.git" refs/heads/main | cut -f1)
+          STAMP="live=$LIVE try=${TRY:-none} main=$MAIN"
+          echo "stamp=$STAMP" >> "$GITHUB_OUTPUT"
+          OLD=$(curl -fsSL "https://catholiceventshub.github.io/${GITHUB_REPOSITORY#*/}/stamp.txt" 2>/dev/null || true)
+          echo "now: $STAMP"; echo "was: $OLD"
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$STAMP" = "$OLD" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Nothing new"; fi
+      - if: steps.check.outputs.skip != '1'
+        uses: actions/checkout@v4
+      - if: steps.check.outputs.skip != '1'
+        name: Make the test copy
+        run: |
+          git clone -q --depth 1 https://github.com/Catholiceventshub/Catholiceventshub.github.io.git ../built
           if git ls-remote --exit-code --heads "https://github.com/$GITHUB_REPOSITORY.git" try >/dev/null; then
-            git clone -q --depth 1 -b try "https://github.com/$GITHUB_REPOSITORY.git" ../built; echo "Showing the try branch"
+            git clone -q --depth 1 -b try "https://github.com/$GITHUB_REPOSITORY.git" ../try
+            if [ -d ../try/overlay ]; then
+              python3 overlay.py apply ../built ../try/overlay; echo "Showing the live copy with the try branch's changes"
+            else
+              rm -rf ../built; mv ../try ../built; echo "Showing the try branch (a frozen copy)"
+            fi
           else
-            git clone -q --depth 1 https://github.com/Catholiceventshub/Catholiceventshub.github.io.git ../built; echo "Showing the live copy"
+            echo "Showing the live copy"
           fi
           python3 make_test_copy.py ../built _site "catholiceventshub.github.io/${GITHUB_REPOSITORY#*/}/"
-      - uses: actions/upload-pages-artifact@v3
-      - id: deploy
+          echo "${{ steps.check.outputs.stamp }}" > _site/stamp.txt
+      - if: steps.check.outputs.skip != '1'
+        uses: actions/upload-pages-artifact@v3
+      - if: steps.check.outputs.skip != '1'
+        id: deploy
         uses: actions/deploy-pages@v4
