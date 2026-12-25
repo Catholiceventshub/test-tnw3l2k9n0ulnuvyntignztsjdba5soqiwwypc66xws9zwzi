@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Charles Borromeo\, Kettering (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-5-lit4f7d5c-20261225@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Christmas Day Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2
+ 026\, page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit56b849-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2026\
+ , page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve41717b-20270102@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Recyclables Collection at St. Charles Borromeo
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:St. Charles Campus\, St. Charles Borromeo\, 4500 Ackerman Blvd\,
+  Kettering\, OH 45429
+DESCRIPTION:Bring accepted recyclables after Masses.\nNo time printed.\nS
+ ource: Mother of God family bulletin\, Dec 20\, 2026\, page 6. https://w
+ ww.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-evea4fa65-20270103@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Recyclables Collection at St. Charles Borromeo
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:St. Charles Campus\, St. Charles Borromeo\, 4500 Ackerman Blvd\,
+  Kettering\, OH 45429
+DESCRIPTION:Bring accepted recyclables after Masses.\nNo time printed.\nS
+ ource: Mother of God family bulletin\, Dec 20\, 2026\, page 6. https://w
+ ww.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eveb2b1c4-20270111@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Infant Baptism Preparation Class at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:St. Charles Borromeo Room\, St. Charles Borromeo\, 4500 Ackerman
+  Blvd\, Kettering\, OH 45429
+DESCRIPTION:RSVP required\; parents attend.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 202
+ 6\, page 2. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve14fdea-20270131@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:The Chosen
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Mother of God Family of Parishes
+DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time 
+ printed.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, page 6
+ . https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve465f75-20270207@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:The Chosen
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Mother of God Family of Parishes
+DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time 
+ printed.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, page 6
+ . https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-ado5246bc-20261225@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Eucharistic Chapel Open at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261225T053000
+DTEND;TZID=America/New_York:20261225T220000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU;UNTIL=20270324T045959Z
+LOCATION:Eucharistic Chapel\, St. Charles Borromeo\, 4500 Ackerman Blvd\,
+  Kettering\, OH 45429
+DESCRIPTION:Open daily for prayer.\nSource: Mother of God family bulletin
+ \, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MGFP_122026_.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-adoab7253-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Adoration with Exposition at St. Charles Borromeo
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270323
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Following 8:30 a.m. Mass.\nNo time printed.\nSource: Mother o
+ f God family bulletin\, Dec 20\, 2026\, page 2. https://www.mgparish.org
+ /s/MGFP_122026_.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-adofa2353-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Holy Hour for Vocations at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270324T045959Z
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:First Fridays holy hour.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, pag
+ e 2. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the 
+ bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-con09d9b6-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T103000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
+ in\, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MGFP_122026_.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve5b94b8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Divorce Care & Support Group
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Francis of Assisi Campus\, Centerville
+DESCRIPTION:13-week group\, Jan 7–Apr 8\, 2027.\nSource: Mother of God fa
+ mily bulletin\, Dec 20\, 2026\, page 6. https://www.mgparish.org/s/MGFP_
+ 122026_.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-youcccf23-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:High School Youth Ministry at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270212T045959Z
+LOCATION:St. Charles Campus\, St. Charles Borromeo\, 4500 Ackerman Blvd\,
+  Kettering\, OH 45429
+DESCRIPTION:Thursday high school youth night.\nListed on this weekday in 
+ more than one week\, so shown weekly.\nSource: Mother of God family bull
+ etin\, Dec 20\, 2026\, page 11. https://www.mgparish.org/s/MGFP_122026_.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

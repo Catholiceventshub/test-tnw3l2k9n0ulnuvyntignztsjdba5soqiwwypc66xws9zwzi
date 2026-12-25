@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Albert the Great\, Kettering (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-5-lit965126-20261225@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Christmas Day Mass at St. Albert the Great
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:Intention of the Celebrant.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, 
+ page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lite517a8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Albert the Great
+DTSTART;TZID=America/New_York:20261231T153000
+DTEND;TZID=America/New_York:20261231T163000
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
+ s set to 1 hour.\nSource: Mother of God family bulletin\, Dec 20\, 2026\
+ , page 7. https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve14fdea-20270131@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:The Chosen
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Mother of God Family of Parishes
+DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time 
+ printed.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, page 6
+ . https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve465f75-20270207@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:The Chosen
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Mother of God Family of Parishes
+DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time 
+ printed.\nSource: Mother of God family bulletin\, Dec 20\, 2026\, page 6
+ . https://www.mgparish.org/s/MGFP_122026_.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-ado998b0e-20261225@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Exposition and Confessions at St. Albert the Great
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:Following Noon Mass.\nNo time printed.\nSource: Mother of God
+  family bulletin\, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MG
+ FP_122026_.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-con9c0f2d-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at St. Albert the Great
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
+ in\, Dec 20\, 2026\, page 2. https://www.mgparish.org/s/MGFP_122026_.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve5b94b8-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Divorce Care & Support Group
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T203000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Francis of Assisi Campus\, Centerville
+DESCRIPTION:13-week group\, Jan 7–Apr 8\, 2027.\nSource: Mother of God fa
+ mily bulletin\, Dec 20\, 2026\, page 6. https://www.mgparish.org/s/MGFP_
+ 122026_.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

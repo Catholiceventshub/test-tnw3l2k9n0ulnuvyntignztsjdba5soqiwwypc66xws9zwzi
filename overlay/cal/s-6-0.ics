@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Church of the Resurrection\, Cincinnati (Bulletin to Calenda
+ r)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-6-litec75a9-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:World Day of Peace Mass at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Church of the Resurrection\, 1619 California Ave\, Cincinnati\, 
+ OH 45237
+DESCRIPTION:Peace and Faithful Citizenship.\nSource: Posted by Archdioces
+ e of Cincinnati. https://resources.catholicaoc.org/event/world-day-of-pe
+ ace-mass\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

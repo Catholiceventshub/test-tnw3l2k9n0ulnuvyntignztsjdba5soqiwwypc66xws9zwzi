@@ -1,0 +1,587 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crescent Parishes (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-6-fel08dd55-20261227@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:St. John Pancake Brunch at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261227T113000
+DTEND;TZID=America/New_York:20261227T123000
+LOCATION:Cafeteria\, St. John the Evangelist\, 7121 Plainfield Rd\, Cinci
+ nnati\, OH 45236
+DESCRIPTION:Pancake brunch.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCH
+ UvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vI
+ HuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve42e148-20261228@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Nativity SVdP Meeting at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+LOCATION:Lower Level\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinna
+ ti\, OH 45213
+DESCRIPTION:St. Vincent de Paul meeting.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=ND
+ YcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hO
+ Z6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-lit87e1fd-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. John the Evangelist\, 7121 Plainfield Rd\, Cincinnati\, OH 4
+ 5236
+DESCRIPTION:New Year's Eve Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, pag
+ e 5. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe
+ 12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgt
+ lC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve6ab8f9-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:SJ/SS Choir at St. Saviour
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:Church\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
+DESCRIPTION:Joint St. John/St. Saviour choir.\nEnd time not printed\, so 
+ it is set to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27
+ \, 2026\, page 3. https://bulletins.discovermass.com/download.php?bullet
+ in=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQ
+ U83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-lit22ae1f-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Mass at St. Saviour
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, pag
+ e 5. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe
+ 12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgt
+ lC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-lit255a46-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Mass at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, OH 45213
+DESCRIPTION:New Year's Day Mass.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, pag
+ e 5. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe
+ 12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgt
+ lC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you 
+ go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-lit7c6b4b-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Spanish Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:New Year's Day Spanish Mass.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 20
+ 26\, page 5. https://bulletins.discovermass.com/download.php?bulletin=ND
+ YcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hO
+ Z6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve3d9290-20270102@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Epiphany Celebration at St. Saviour
+DTSTART;TZID=America/New_York:20270102T170000
+DTEND;TZID=America/New_York:20270102T180000
+LOCATION:Undercroft\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 452
+ 36
+DESCRIPTION:Bilingual Mass\, potluck\, activities\, music\, dancing.\nEnd
+  time not printed\, so it is set to 1 hour.\nSource: Crescent Parishes f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.
+ com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd1
+ 7toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve8437e2-20270103@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Latina Baptism Class at Holy Trinity
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T100000
+LOCATION:Trinity Room\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
+ 212
+DESCRIPTION:Baptism preparation class.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026
+ \, page 3. https://bulletins.discovermass.com/download.php?bulletin=NDYc
+ KMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6
+ gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve589aad-20270105@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Holy Trinity SVdP Meeting at Holy Trinity
+DTSTART;TZID=America/New_York:20270105T130000
+DTEND;TZID=America/New_York:20270105T140000
+LOCATION:Trinity Room\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
+ 212
+DESCRIPTION:St. Vincent de Paul meeting.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=ND
+ YcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hO
+ Z6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve66aa79-20270105@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:St. Saviour SVdP Meeting at St. Saviour
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T200000
+LOCATION:Room a\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
+DESCRIPTION:St. Vincent de Paul meeting.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 20
+ 26\, page 3. https://bulletins.discovermass.com/download.php?bulletin=ND
+ YcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hO
+ Z6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve74f0ae-20270106@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:SJ/SS Choir Rehearsal at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+LOCATION:Church\, St. John the Evangelist\, 7121 Plainfield Rd\, Cincinna
+ ti\, OH 45236
+DESCRIPTION:Joint St. John/St. Saviour choir rehearsal.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: Crescent Parishes family bulleti
+ n\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/download.
+ php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7
+ CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-evea8fd6b-20270106@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Holy Trinity Men's Club Mtg at Holy Trinity
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T200000
+LOCATION:Trinity Hall\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
+ 212
+DESCRIPTION:Men's Club meeting.\nEnd time not printed\, so it is set to 1
+  hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, page
+  3. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe1
+ 2zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtl
+ C8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-evec4c2fd-20270106@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:St. John Dad's & Men's Club at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270106T200000
+DTEND;TZID=America/New_York:20270106T210000
+LOCATION:Lefferst Hall\, St. John the Evangelist\, 7121 Plainfield Rd\, C
+ incinnati\, OH 45236
+DESCRIPTION:Dad's & Men's Club meeting.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 202
+ 6\, page 3. https://bulletins.discovermass.com/download.php?bulletin=NDY
+ cKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ
+ 6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve1db2fa-20270107@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Atrium at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20270107T093000
+DTEND;TZID=America/New_York:20270107T103000
+LOCATION:Atrium Room\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinna
+ ti\, OH 45213
+DESCRIPTION:Atrium.\nEnd time not printed\, so it is set to 1 hour.\nSour
+ ce: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLg
+ fCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrq
+ pz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-felac4356-20270107@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Senior Lunch & Games at St. Saviour
+DTSTART;TZID=America/New_York:20270107T120000
+DTEND;TZID=America/New_York:20270107T130000
+LOCATION:Room a\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
+DESCRIPTION:Senior lunch and games.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, 
+ page 3. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMW
+ Dpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQ
+ QgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve92cc21-20270107@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:BOW at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20270107T163000
+DTEND;TZID=America/New_York:20270107T173000
+LOCATION:Chapel\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, 
+ OH 45213
+DESCRIPTION:BOW.\nEnd time not printed\, so it is set to 1 hour.\nSource:
+  Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://bul
+ letins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM
+ 5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7
+ QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve4b69ae-20270107@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Comunidad Prayer Group at Holy Trinity
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T200000
+LOCATION:Church\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Comunidad prayer group.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, 
+ page 3. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMW
+ Dpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQ
+ QgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-you2238c3-20270108@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Comunidad Youth Group at Holy Trinity
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T200000
+LOCATION:Day Chapel\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 4521
+ 2
+DESCRIPTION:Comunidad youth group.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, p
+ age 3. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWD
+ pe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQ
+ gtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-fel878426-20270109@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Trivia Night at St. Saviour
+DTSTART;TZID=America/New_York:20270109T190000
+DTEND;TZID=America/New_York:20270109T200000
+LOCATION:Undercroft\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 452
+ 36
+DESCRIPTION:Teams up to 8\; $5 per person\; doors 6:30 pm.\nEnd time not 
+ printed\, so it is set to 1 hour.\nSource: Crescent Parishes family bull
+ etin\, Dec 27\, 2026\, page 3. https://bulletins.discovermass.com/downlo
+ ad.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N
+ 8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-evefab305-20270110@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:P.R.E.P Class Families at St. Saviour
+DTSTART;TZID=America/New_York:20270110T093000
+DTEND;TZID=America/New_York:20270110T103000
+LOCATION:Undercroft\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 452
+ 36
+DESCRIPTION:P.R.E.P class families.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, 
+ page 3. https://bulletins.discovermass.com/download.php?bulletin=NDYcKMW
+ Dpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQ
+ QgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve96c326-20270110@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Transfiguration Baptism Class at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20270110T000000
+DTEND;TZID=America/New_York:20270110T010000
+LOCATION:Chapel\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, 
+ OH 45213
+DESCRIPTION:Time printed as 12:00 am.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\
+ , page 3. https://bulletins.discovermass.com/download.php?bulletin=NDYcK
+ MWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6g
+ GQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-evee34746-20270110@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confirmation Prep Classes at St. Saviour
+DTSTART;TZID=America/New_York:20270110T063000
+DTEND;TZID=America/New_York:20270110T073000
+LOCATION:Undercroft\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 452
+ 36
+DESCRIPTION:Time printed as 6:30 am.\nEnd time not printed\, so it is set
+  to 1 hour.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\,
+  page 3. https://bulletins.discovermass.com/download.php?bulletin=NDYcKM
+ WDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gG
+ QQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eved608c7-20270130@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:The Rescue Project at St. Saviour
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+LOCATION:Undercroft\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 452
+ 36
+DESCRIPTION:Free eight-week Gospel series\; Saturday mornings through Mar
+ ch 20.\nNo time printed.\nSource: Crescent Parishes family bulletin\, De
+ c 27\, 2026\, page 12. https://bulletins.discovermass.com/download.php?b
+ ulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79h
+ Kn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-litec75a9-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:World Day of Peace Mass at Church of the Resurrection
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T130000
+LOCATION:Church of the Resurrection\, 1619 California Ave\, Cincinnati\, 
+ OH 45237
+DESCRIPTION:Peace and Faithful Citizenship.\nSource: Posted by Archdioces
+ e of Cincinnati. https://resources.catholicaoc.org/event/world-day-of-pe
+ ace-mass\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-ado88aa9d-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Adoration of the Blessed Sacrament at Holy Trinity
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T210000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:Church\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Weekly Saturday adoration.\nSource: Crescent Parishes family 
+ bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/do
+ wnload.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9
+ so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-conb03431-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Reconciliation at St. Saviour
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
+DESCRIPTION:Weekly Saturday confession.\nSource: Crescent Parishes family
+  bulletin\, Dec 27\, 2026\, page 4. https://bulletins.discovermass.com/d
+ ownload.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg
+ 9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-con7ffe02-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Reconciliation (en Español) at Holy Trinity
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T210000
+RRULE:FREQ=MONTHLY;BYDAY=2SA,4SA;UNTIL=20270324T045959Z
+LOCATION:Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Spanish confession\, 2nd and 4th Saturdays.\nSource: Crescent
+  Parishes family bulletin\, Dec 27\, 2026\, page 4. https://bulletins.di
+ scovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuI
+ X2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve01f59e-20270110@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Living Rosary at St. John the Evangelist
+DTSTART;TZID=America/New_York:20270110T114000
+DTEND;TZID=America/New_York:20270110T124000
+RRULE:FREQ=MONTHLY;BYDAY=2SU;UNTIL=20270324T045959Z
+LOCATION:St. John the Evangelist\, 7121 Plainfield Rd\, Cincinnati\, OH 4
+ 5236
+DESCRIPTION:After 10:30 Mass\; all are welcome.\nStart time worked out fr
+ om the Mass time printed.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 8. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHU
+ vKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIH
+ uHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve22a0ee-20270202@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:GriefShare at Holy Trinity
+DTSTART;TZID=America/New_York:20270202T163000
+DTEND;TZID=America/New_York:20270202T180000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270428T045959Z
+LOCATION:Trinity Hall\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
+ 212
+DESCRIPTION:Starts Feb 2\, runs through Apr 27.\nSource: Crescent Parishe
+ s family bulletin\, Dec 27\, 2026\, page 9. https://bulletins.discoverma
+ ss.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5zSmcMIuIX2FUNBoV
+ hd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA2cSYlhs%3D\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve7aa35d-20261228@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Comunidad Bible Study at Holy Trinity
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270110T045959Z
+LOCATION:Trinity Hall\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
+ 212
+DESCRIPTION:Comunidad Bible Study.\nListed on this weekday in more than o
+ ne week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCH
+ UvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vI
+ HuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve9e74d3-20261229@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Comunidad Bible Study at Holy Trinity
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270110T045959Z
+LOCATION:Dining Room\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 452
+ 12
+DESCRIPTION:Comunidad Bible Study.\nListed on this weekday in more than o
+ ne week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. 
+ https://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCH
+ UvKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vI
+ HuHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve9aac0b-20261230@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Wednesday Wonderings at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20261230T093000
+DTEND;TZID=America/New_York:20261230T103000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270110T045959Z
+LOCATION:Chapel\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinnati\, 
+ OH 45213
+DESCRIPTION:Wednesday Wonderings.\nListed on this weekday in more than on
+ e week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. h
+ ttps://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHU
+ vKTuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIH
+ uHL1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve3a6d5c-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Men's Prayer Group at Holy Trinity
+DTSTART;TZID=America/New_York:20261231T060000
+DTEND;TZID=America/New_York:20261231T070000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
+LOCATION:Trinity Hall\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45
+ 212
+DESCRIPTION:Men's prayer group.\nListed on this weekday in more than one 
+ week\, so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\
+ nSource: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. htt
+ ps://bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvK
+ TuoLgfCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuH
+ L1mrqpz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve6040a7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Bible Study at St. Saviour
+DTSTART;TZID=America/New_York:20261231T133000
+DTEND;TZID=America/New_York:20261231T143000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
+LOCATION:Room B\, St. Saviour\, 4136 Myrtle Ave\, Cincinnati\, OH 45236
+DESCRIPTION:Bible study.\nListed on this weekday in more than one week\, 
+ so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource
+ : Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://bu
+ lletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfC
+ M5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz
+ 7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve7153c7-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Atrium 2 at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270110T045959Z
+LOCATION:Atrium Room\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinna
+ ti\, OH 45213
+DESCRIPTION:Atrium 2.\nListed on this weekday in more than one week\, so 
+ shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource: C
+ rescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5z
+ SmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA
+ 2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eveada7c1-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Asamblea at Holy Trinity
+DTSTART;TZID=America/New_York:20261226T170000
+DTEND;TZID=America/New_York:20261226T180000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270110T045959Z
+LOCATION:Church\, Holy Trinity\, 2420 Drex Ave\, Cincinnati\, OH 45212
+DESCRIPTION:Asamblea.\nListed on this weekday in more than one week\, so 
+ shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSource: C
+ rescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLgfCM5z
+ SmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrqpz7QA
+ 2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-6-eve574f61-20261227@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Sunday Atrium at Nativity of Our Lord
+DTSTART;TZID=America/New_York:20261227T104500
+DTEND;TZID=America/New_York:20261227T114500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270111T045959Z
+LOCATION:Atrium Room\, Nativity of Our Lord\, 5935 Pandora Ave\, Cincinna
+ ti\, OH 45213
+DESCRIPTION:Sunday Atrium.\nListed on this weekday in more than one week\
+ , so shown weekly.\nEnd time not printed\, so it is set to 1 hour.\nSour
+ ce: Crescent Parishes family bulletin\, Dec 27\, 2026\, page 3. https://
+ bulletins.discovermass.com/download.php?bulletin=NDYcKMWDpe12zCHUvKTuoLg
+ fCM5zSmcMIuIX2FUNBoVhd17toTg9so8N8A7CS79hKn2bQU83hOZ6gGQQgtlC8vIHuHL1mrq
+ pz7QA2cSYlhs%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uptown Catholic (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-10-litbb522f-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Mass at St. Monica-St. George
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
+ 9
+DESCRIPTION:Holy day Mass\; intention for Benefactors of Catholic Bearcat
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: Uptown Cathol
+ ic family bulletin\, Dec 27\, 2026\, page 2. https://files.ecatholic.com
+ /29515/documents/2026/12/Uptown%20Catholic%2012-27%20.pdf\nUnofficial. C
+ heck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-eved23595-20270103@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Good Shepherd & the Child Book Study at Annunciation
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+LOCATION:Klug Center\, Annunciation\, 3547 Clifton Ave\, Cincinnati\, OH 
+ 45220
+DESCRIPTION:Following 9am Mass\; books provided\; childcare available.\nN
+ o time printed.\nSource: Uptown Catholic family bulletin\, Dec 27\, 2026
+ \, page 4. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20
+ Catholic%2012-27%20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-eve00b602-20270207@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Good Shepherd & the Child Book Study at Annunciation
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Klug Center\, Annunciation\, 3547 Clifton Ave\, Cincinnati\, OH 
+ 45220
+DESCRIPTION:Following 9am Mass\; books provided\; childcare available.\nN
+ o time printed.\nSource: Uptown Catholic family bulletin\, Dec 27\, 2026
+ \, page 4. https://files.ecatholic.com/29515/documents/2026/12/Uptown%20
+ Catholic%2012-27%20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-you50bb4f-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:SEEK 2027
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Greater Columbus Convention Center
+DESCRIPTION:Jan 1-5\; register at seek.focus.org.\nNo time printed.\nSour
+ ce: Uptown Catholic family bulletin\, Dec 27\, 2026\, page 3. https://fi
+ les.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-27%20.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit15009d-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2026-12-26\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-litad1f9b-20270102@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-02\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit75271a-20270109@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-09\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit816371-20270116@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-16\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-litd45264-20270123@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270123T090000
+DTEND;TZID=America/New_York:20270123T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-23\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit05ea94-20270130@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270130T090000
+DTEND;TZID=America/New_York:20270130T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-30\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lita9e287-20270206@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270206T090000
+DTEND;TZID=America/New_York:20270206T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-02-06\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit263ee7-20270213@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270213T090000
+DTEND;TZID=America/New_York:20270213T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-02-13\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit9e0b2f-20270220@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270220T090000
+DTEND;TZID=America/New_York:20270220T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-02-20\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-adoa3e198-20261229@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Eucharistic Adoration at St. Monica-St. George
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T045959Z
+LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
+ 9
+DESCRIPTION:Regular weekly adoration hours.\nSource: Uptown Catholic fami
+ ly bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/29515/
+ documents/2026/12/Uptown%20Catholic%2012-27%20.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-ado2b7e33-20261230@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Eucharistic Adoration at St. Monica-St. George
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
+ 9
+DESCRIPTION:Regular weekly adoration hours.\nSource: Uptown Catholic fami
+ ly bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/29515/
+ documents/2026/12/Uptown%20Catholic%2012-27%20.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-ado8bef0f-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Eucharistic Adoration at St. Monica-St. George
+DTSTART;TZID=America/New_York:20261231T083000
+DTEND;TZID=America/New_York:20261231T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
+ 9
+DESCRIPTION:Regular weekly adoration hours.\nSource: Uptown Catholic fami
+ ly bulletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/29515/
+ documents/2026/12/Uptown%20Catholic%2012-27%20.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-conca066e-20261229@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at St. Monica-St. George
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270324T045959Z
+LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
+ 9
+DESCRIPTION:Regular weekly confession.\nSource: Uptown Catholic family bu
+ lletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/29515/docum
+ ents/2026/12/Uptown%20Catholic%2012-27%20.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-con03d203-20261230@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at St. Monica-St. George
+DTSTART;TZID=America/New_York:20261230T083000
+DTEND;TZID=America/New_York:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;UNTIL=20270324T045959Z
+LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
+ 9
+DESCRIPTION:Regular weekly confession.\nSource: Uptown Catholic family bu
+ lletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/29515/docum
+ ents/2026/12/Uptown%20Catholic%2012-27%20.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-conf18454-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at St. Monica-St. George
+DTSTART;TZID=America/New_York:20261226T100000
+DTEND;TZID=America/New_York:20261226T110000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Monica-St. George\, 328 W McMillan St\, Cincinnati\, OH 4521
+ 9
+DESCRIPTION:Regular weekly confession.\nSource: Uptown Catholic family bu
+ lletin\, Dec 27\, 2026\, page 1. https://files.ecatholic.com/29515/docum
+ ents/2026/12/Uptown%20Catholic%2012-27%20.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-conbbfff8-20261227@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at Annunciation
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T045959Z
+LOCATION:Annunciation\, 3547 Clifton Ave\, Cincinnati\, OH 45220
+DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
+ et to 30 minutes.\nSource: Uptown Catholic family bulletin\, Dec 27\, 20
+ 26\, page 1. https://files.ecatholic.com/29515/documents/2026/12/Uptown%
+ 20Catholic%2012-27%20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-eve379cf5-20261230@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Rosary at Annunciation
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:Annunciation Church\, Annunciation\, 3547 Clifton Ave\, Cincinna
+ ti\, OH 45220
+DESCRIPTION:Pray for Church\, community\, and world.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Uptown Catholic family bulletin\, D
+ ec 27\, 2026\, page 4. https://files.ecatholic.com/29515/documents/2026/
+ 12/Uptown%20Catholic%2012-27%20.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-eved91ac9-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:ICC Foundations
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270318
+LOCATION:Zoom
+DESCRIPTION:Live on Zoom\; 10 weeks through March 18.\nNo time printed.\n
+ Source: Uptown Catholic family bulletin\, Dec 27\, 2026\, page 4. https:
+ //files.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-27%
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

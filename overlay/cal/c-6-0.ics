@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Peter in Chains\, Hamilton (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:C-6-eve354cbd-20270110@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Spiritual Adoption Baby Shower
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:St. Stephen Family of Parishes
+DESCRIPTION:Baby items collected Jan 2-10 for Pathway to Hope.\nNo time p
+ rinted.\nSource: St. Stephen family bulletin\, Dec 27\, 2026\, page 11. 
+ https://files.ecatholic.com/38715/bulletins/20261227.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-6-felced30f-20270113@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Craft Night: Miniature Grotto Shrines at St. Peter in Chains
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T193000
+LOCATION:St. Peter in Chains Parish Rectory\, St. Peter in Chains\, 382 L
+ iberty Ave\, Hamilton\, OH 45013
+DESCRIPTION:Monthly craft night\; supplies provided\; all welcome.\nSourc
+ e: St. Stephen family bulletin\, Dec 27\, 2026\, page 8. https://files.e
+ catholic.com/38715/bulletins/20261227.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-6-eve0c54ec-20270116@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Pre-Baptismal Classes (Spanish)
+DTSTART;TZID=America/New_York:20270116T130000
+DTEND;TZID=America/New_York:20270116T160000
+LOCATION:St. Stephen Family of Parishes
+DESCRIPTION:Spanish pre-baptismal talks\; no class in December.\nSource: 
+ St. Stephen family bulletin\, Dec 27\, 2026\, page 13. https://files.eca
+ tholic.com/38715/bulletins/20261227.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+END:VCALENDAR

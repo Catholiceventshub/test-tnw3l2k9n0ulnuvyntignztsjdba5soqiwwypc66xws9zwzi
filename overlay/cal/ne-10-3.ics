@@ -1,0 +1,248 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Christopher\, Vandalia (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-10-ado57ce71-20270102@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:EXALT Eucharistic Adoration at St. Christopher
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+LOCATION:Church\, St. Christopher\, 435 E National Rd\, Vandalia\, OH 453
+ 77
+DESCRIPTION:After 5:00pm Mass.\nNo time printed.\nSource: St. Gabriel fam
+ ily bulletin\, Dec 27\, 2026\, page 6. https://container.parishesonline.
+ com/bulletins/14/1804/20261227B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-litddeb55-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:New Year's Eve Vigil Mass at St. Christopher
+DTSTART;TZID=America/New_York:20261231T183000
+DTEND;TZID=America/New_York:20261231T193000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Vigil Mass\; livestreamed.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 27\, 2026\, pag
+ e 2. https://container.parishesonline.com/bulletins/14/1804/20261227B.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit1a1fb0-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Mary\, the Holy Mother of God Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:New Year's Day Mass\; livestreamed.\nEnd time not printed\, s
+ o it is set to 1 hour.\nSource: St. Gabriel family bulletin\, Dec 27\, 2
+ 026\, page 2. https://container.parishesonline.com/bulletins/14/1804/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-litee81dc-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Deaf Community Mass at St. Christopher
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T160000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Weekly Mass and Confessions at St. Christopher’s in Van Dalia
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/event/mass-and-deaf-community-meeting/2026-12-26\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit03828e-20270102@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Deaf Community Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270102T140000
+DTEND;TZID=America/New_York:20270102T160000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Weekly Mass and Confessions at St. Christopher’s in Van Dalia
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/event/mass-and-deaf-community-meeting/2027-01-02\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit513d3b-20270109@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Deaf Community Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270109T140000
+DTEND;TZID=America/New_York:20270109T160000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Weekly Mass and Confessions at St. Christopher’s in Van Dalia
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/event/mass-and-deaf-community-meeting/2027-01-09\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit247270-20270116@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Deaf Community Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270116T140000
+DTEND;TZID=America/New_York:20270116T160000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Weekly Mass and Confessions at St. Christopher’s in Van Dalia
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/event/mass-and-deaf-community-meeting/2027-01-16\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lite9b9e1-20270123@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Deaf Community Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270123T140000
+DTEND;TZID=America/New_York:20270123T160000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Weekly Mass and Confessions at St. Christopher’s in Van Dalia
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/event/mass-and-deaf-community-meeting/2027-01-23\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit90fad3-20270130@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Deaf Community Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270130T140000
+DTEND;TZID=America/New_York:20270130T160000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Weekly Mass and Confessions at St. Christopher’s in Van Dalia
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/event/mass-and-deaf-community-meeting/2027-01-30\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-litc72d10-20270206@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Deaf Community Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270206T140000
+DTEND;TZID=America/New_York:20270206T160000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Weekly Mass and Confessions at St. Christopher’s in Van Dalia
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/event/mass-and-deaf-community-meeting/2027-02-06\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lit054cc5-20270213@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Deaf Community Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270213T140000
+DTEND;TZID=America/New_York:20270213T160000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Weekly Mass and Confessions at St. Christopher’s in Van Dalia
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/event/mass-and-deaf-community-meeting/2027-02-13\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-lita63eb3-20270220@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Deaf Community Mass at St. Christopher
+DTSTART;TZID=America/New_York:20270220T140000
+DTEND;TZID=America/New_York:20270220T160000
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Weekly Mass and Confessions at St. Christopher’s in Van Dalia
+ .\nSource: Posted by Archdiocese of Cincinnati. https://resources.cathol
+ icaoc.org/event/mass-and-deaf-community-meeting/2027-02-20\nUnofficial. 
+ Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-eveae39c3-20270116@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Springs in the Desert Catholic Small Group
+DTSTART;TZID=America/New_York:20270116T093000
+DTEND;TZID=America/New_York:20270116T110000
+RRULE:FREQ=MONTHLY;BYDAY=3SA;UNTIL=20270324T045959Z
+LOCATION:Sacred Heart Rectory\, New Carlisle
+DESCRIPTION:Women's infertility small group\; begins Jan 16\, 2027\; brea
+ kfast provided.\nSource: St. Gabriel family bulletin\, Dec 27\, 2026\, p
+ age 5. https://container.parishesonline.com/bulletins/14/1804/20261227B.
+ pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-eve3183c8-20270105@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:St. Vincent de Paul Meeting at St. Christopher
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T193000
+RRULE:FREQ=MONTHLY;BYDAY=1TU,3TU;UNTIL=20270324T045959Z
+LOCATION:Bridal Room\, St. Christopher\, 435 E National Rd\, Vandalia\, O
+ H 45377
+DESCRIPTION:Forming new SVDP conference\; interested parishioners welcome
+ .\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Gabriel f
+ amily bulletin\, Dec 27\, 2026\, page 3. https://container.parishesonlin
+ e.com/bulletins/14/1804/20261227B.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-adoe7c775-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Adoration at St. Christopher
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T181500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
+  https://container.parishesonline.com/bulletins/14/1804/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-conab1d35-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at St. Christopher
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T181500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
+  https://container.parishesonline.com/bulletins/14/1804/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-con4d14d1-20261225@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at St. Christopher
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270323
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:After 9:00am Mass.\nNo time printed.\nSource: St. Gabriel fam
+ ily bulletin\, Dec 27\, 2026\, page 8. https://container.parishesonline.
+ com/bulletins/14/1804/20261227B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-10-concf7f6b-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at St. Christopher
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Christopher\, 435 E National Rd\, Vandalia\, OH 45377
+DESCRIPTION:Source: St. Gabriel family bulletin\, Dec 27\, 2026\, page 8.
+  https://container.parishesonline.com/bulletins/14/1804/20261227B.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

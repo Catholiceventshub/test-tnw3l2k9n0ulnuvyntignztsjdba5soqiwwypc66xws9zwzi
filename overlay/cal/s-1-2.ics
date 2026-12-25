@@ -1,0 +1,188 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Gabriel\, Glendale (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-1-lit396fc2-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Feast Day Mass at St. Gabriel
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Gabriel\, 48 W Sharon Ave\, Cincinnati\, OH 45246
+DESCRIPTION:Feast Day Mass\, New Year's Day.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Carlo Acutis family bulletin\, Dec 27\, 202
+ 6\, page 6. https://container.parishesonline.com/bulletins/14/1815/20261
+ 227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-lite37465-20270106@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Epiphany Mass at St. Gabriel
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T130000
+LOCATION:St. Gabriel\, 48 W Sharon Ave\, Cincinnati\, OH 45246
+DESCRIPTION:Feast of the Epiphany.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 1
+ 2. https://container.parishesonline.com/bulletins/14/1815/20261227B.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-lit6b6be3-20270120@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Sacrament of Confirmation
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+LOCATION:Carlo Acutis Family of Parishes
+DESCRIPTION:Confirmation candidates\; time and church not printed.\nNo ti
+ me printed.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\, page
+  5. https://container.parishesonline.com/bulletins/14/1815/20261227B.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-dea876fae-20270122@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Boys Volleyball Registration Deadline
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+LOCATION:Carlo Acutis Family of Parishes
+DESCRIPTION:Registration closes\; sign up online.\nNo time printed.\nSour
+ ce: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 7. https://conta
+ iner.parishesonline.com/bulletins/14/1815/20261227B.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-litcd8370-20270126@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Candlelight Mass at St. Gabriel
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T200000
+LOCATION:St. Gabriel\, 48 W Sharon Ave\, Cincinnati\, OH 45246
+DESCRIPTION:Candlelit Mass for prayer and Eucharistic stillness.\nEnd tim
+ e not printed\, so it is set to 1 hour.\nSource: Carlo Acutis family bul
+ letin\, Dec 27\, 2026\, page 12. https://container.parishesonline.com/bu
+ lletins/14/1815/20261227B.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-fel1ca5cf-20270128@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Young Adult Social
+DTSTART;TZID=America/New_York:20270128T191500
+DTEND;TZID=America/New_York:20270128T201500
+LOCATION:Carlo Acutis Family of Parishes
+DESCRIPTION:Ages 18-35\; at Third Eye Brewing.\nEnd time not printed\, so
+  it is set to 1 hour.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2
+ 026\, page 6. https://container.parishesonline.com/bulletins/14/1815/202
+ 61227B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-litd6733d-20270210@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Ash Wednesday
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+LOCATION:Carlo Acutis Family of Parishes
+DESCRIPTION:Ash Wednesday\; schedule not printed.\nNo time printed.\nSour
+ ce: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 10. https://cont
+ ainer.parishesonline.com/bulletins/14/1815/20261227B.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-fela8567f-20270212@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Fish Fry
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+LOCATION:Carlo Acutis Family of Parishes
+DESCRIPTION:Parish fish fry.\nNo time printed.\nSource: Carlo Acutis fami
+ ly bulletin\, Dec 27\, 2026\, page 10. https://container.parishesonline.
+ com/bulletins/14/1815/20261227B.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-ado3fce0e-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Exposition of the Blessed Sacrament at St. Gabriel
+DTSTART;TZID=America/New_York:20261226T093000
+DTEND;TZID=America/New_York:20261226T103000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Gabriel\, 48 W Sharon Ave\, Cincinnati\, OH 45246
+DESCRIPTION:Weekly Eucharistic exposition.\nEnd time not printed\, so it 
+ is set to 1 hour.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\
+ , page 4. https://container.parishesonline.com/bulletins/14/1815/2026122
+ 7B.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-con994b06-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Confession at St. Gabriel
+DTSTART;TZID=America/New_York:20261226T093000
+DTEND;TZID=America/New_York:20261226T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T045959Z
+LOCATION:St. Gabriel\, 48 W Sharon Ave\, Cincinnati\, OH 45246
+DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
+  minutes.\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 4
+ . https://container.parishesonline.com/bulletins/14/1815/20261227B.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-evebb30cf-20261230@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Rosary at St. Gabriel
+DTSTART;TZID=America/New_York:20261230T123000
+DTEND;TZID=America/New_York:20261230T133000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T045959Z
+LOCATION:St. Gabriel\, 48 W Sharon Ave\, Cincinnati\, OH 45246
+DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Carlo Acutis family bulletin\, Dec 27\, 2026\, page 4. https:
+ //container.parishesonline.com/bulletins/14/1815/20261227B.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-eve93260a-20270104@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Exodus: Called to Freedom Bible Study
+DTSTART;TZID=America/New_York:20270104T183000
+DTEND;TZID=America/New_York:20270104T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T045959Z
+LOCATION:Spirit House
+DESCRIPTION:Starts Jan 4\; video and discussion series.\nSource: Carlo Ac
+ utis family bulletin\, Dec 27\, 2026\, page 6. https://container.parishe
+ sonline.com/bulletins/14/1815/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-1-eve340380-20270107@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Exodus: Called to Freedom Bible Study
+DTSTART;TZID=America/New_York:20270107T091500
+DTEND;TZID=America/New_York:20270107T110000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T045959Z
+LOCATION:Spirit House
+DESCRIPTION:Starts Jan 7\; video and discussion series.\nSource: Carlo Ac
+ utis family bulletin\, Dec 27\, 2026\, page 6. https://container.parishe
+ sonline.com/bulletins/14/1815/20261227B.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+END:VCALENDAR

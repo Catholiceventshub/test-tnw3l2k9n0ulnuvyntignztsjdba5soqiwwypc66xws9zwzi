@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Name\, Cincinnati (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-10-you50bb4f-20270101@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:SEEK 2027
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+LOCATION:Greater Columbus Convention Center
+DESCRIPTION:Jan 1-5\; register at seek.focus.org.\nNo time printed.\nSour
+ ce: Uptown Catholic family bulletin\, Dec 27\, 2026\, page 3. https://fi
+ les.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-27%20.p
+ df\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit15009d-20261226@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2026-12-26\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-litad1f9b-20270102@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-02\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit75271a-20270109@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-09\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit816371-20270116@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-16\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-litd45264-20270123@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270123T090000
+DTEND;TZID=America/New_York:20270123T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-23\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit05ea94-20270130@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270130T090000
+DTEND;TZID=America/New_York:20270130T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-01-30\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lita9e287-20270206@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270206T090000
+DTEND;TZID=America/New_York:20270206T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-02-06\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit263ee7-20270213@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270213T090000
+DTEND;TZID=America/New_York:20270213T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-02-13\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-lit9e0b2f-20270220@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
+DTSTART;TZID=America/New_York:20270220T090000
+DTEND;TZID=America/New_York:20270220T100000
+LOCATION:Holy Name\, 2422 Auburn Ave\, Cincinnati\, OH 45219
+DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
+ urn Avenue\, followed by a rosary.\nSource: Posted by Archdiocese of Cin
+ cinnati. https://resources.catholicaoc.org/event/saturday-pro-life-praye
+ r-vigil-2026-05-30/2027-02-20\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-10-eved91ac9-20261231@bulletin-to-calendar
+DTSTAMP:20261225T011456Z
+SUMMARY:ICC Foundations
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270318
+LOCATION:Zoom
+DESCRIPTION:Live on Zoom\; 10 weeks through March 18.\nNo time printed.\n
+ Source: Uptown Catholic family bulletin\, Dec 27\, 2026\, page 4. https:
+ //files.ecatholic.com/29515/documents/2026/12/Uptown%20Catholic%2012-27%
+ 20.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR
