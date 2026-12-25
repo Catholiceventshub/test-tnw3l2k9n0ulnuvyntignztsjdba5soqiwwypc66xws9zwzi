@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:NE-5-lit4f7d5c-20261225@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Christmas Day Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -37,7 +37,7 @@ DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-litcde8b0-20261225@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Christmas Day Mass at Ascension
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T103000
@@ -49,7 +49,7 @@ DESCRIPTION:Mother of God Family of Parishes.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit965126-20261225@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Christmas Day Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261225T100000
 DTEND;TZID=America/New_York:20261225T110000
@@ -61,7 +61,7 @@ DESCRIPTION:Intention of the Celebrant.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lite517a8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Albert the Great
 DTSTART;TZID=America/New_York:20261231T153000
 DTEND;TZID=America/New_York:20261231T163000
@@ -73,7 +73,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit56b849-20261231@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Mary\, Mother of God Vigil Mass at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T183000
@@ -85,7 +85,7 @@ DESCRIPTION:Holy Day of Obligation vigil.\nEnd time not printed\, so it i
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-lit51981b-20270101@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Mary\, Mother of God Holy Day Mass at Ascension
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -97,7 +97,7 @@ DESCRIPTION:Holy Day of Obligation.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve41717b-20270102@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Recyclables Collection at St. Charles Borromeo
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
@@ -110,7 +110,7 @@ DESCRIPTION:Bring accepted recyclables after Masses.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-evea4fa65-20270103@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Recyclables Collection at St. Charles Borromeo
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -123,7 +123,7 @@ DESCRIPTION:Bring accepted recyclables after Masses.\nNo time printed.\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eveb2b1c4-20270111@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Infant Baptism Preparation Class at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T200000
@@ -136,7 +136,7 @@ DESCRIPTION:RSVP required\; parents attend.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-fel032f8d-20270115@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Bunco Night at Ascension
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -149,7 +149,7 @@ DESCRIPTION:Evening of fun\, friendship and fellowship.\nNo time printed.
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve14fdea-20270131@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:The Chosen
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -161,7 +161,7 @@ DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve465f75-20270207@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:The Chosen
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -173,7 +173,7 @@ DESCRIPTION:Tentative\; after 10 a.m. and 5 p.m. Sunday Masses.\nNo time
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve8371d5-20270207@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Infant Baptism Preparation Class at Ascension
 DTSTART;TZID=America/New_York:20270207T093000
 DTEND;TZID=America/New_York:20270207T103000
@@ -186,7 +186,7 @@ DESCRIPTION:RSVP required\; parents attend.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-youc25eba-20270116@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Bethany Brunch – January 16\, 2027 at Ascension
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T120000
@@ -198,7 +198,7 @@ DESCRIPTION:BETHANY BRUNCH WITH THE FRANCISCAN SISTERS TOR of PENANCE of
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-ado998b0e-20261225@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Exposition and Confessions at St. Albert the Great
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -210,7 +210,7 @@ DESCRIPTION:Following Noon Mass.\nNo time printed.\nSource: Mother of God
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-ado5246bc-20261225@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Eucharistic Chapel Open at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261225T053000
 DTEND;TZID=America/New_York:20261225T220000
@@ -223,7 +223,7 @@ DESCRIPTION:Open daily for prayer.\nSource: Mother of God family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-adoab7253-20270101@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Adoration with Exposition at St. Charles Borromeo
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -235,7 +235,7 @@ DESCRIPTION:Following 8:30 a.m. Mass.\nNo time printed.\nSource: Mother o
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-adofa2353-20270101@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Holy Hour for Vocations at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T200000
@@ -248,7 +248,7 @@ DESCRIPTION:First Fridays holy hour.\nEnd time not printed\, so it is set
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con61969b-20261226@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Confession at Ascension
 DTSTART;TZID=America/New_York:20261226T154500
 DTEND;TZID=America/New_York:20261226T163000
@@ -260,7 +260,7 @@ DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con4a8ca1-20261227@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Confession at Ascension
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T163000
@@ -272,7 +272,7 @@ DESCRIPTION:Sunday reconciliation.\nSource: Mother of God family bulletin
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con9c0f2d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Confession at St. Albert the Great
 DTSTART;TZID=America/New_York:20261226T150000
 DTEND;TZID=America/New_York:20261226T160000
@@ -284,7 +284,7 @@ DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-con09d9b6-20261226@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Confession at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T103000
@@ -296,7 +296,7 @@ DESCRIPTION:Saturday reconciliation.\nSource: Mother of God family bullet
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-eve5b94b8-20261231@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:Divorce Care & Support Group
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T203000
@@ -308,7 +308,7 @@ DESCRIPTION:13-week group\, Jan 7–Apr 8\, 2027.\nSource: Mother of God fa
 END:VEVENT
 BEGIN:VEVENT
 UID:NE-5-youcccf23-20261231@bulletin-to-calendar
-DTSTAMP:20261225T012329Z
+DTSTAMP:20261225T012718Z
 SUMMARY:High School Youth Ministry at St. Charles Borromeo
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T200000
