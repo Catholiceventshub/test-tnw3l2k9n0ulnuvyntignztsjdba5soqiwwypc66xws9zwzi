@@ -25,6 +25,9 @@ def page(t):
     t = re.sub(r'const PREVIEW = [^;]*;', 'const PREVIEW = true;', t)
     t = t.replace("location.host + '/'", "location.host + '%s'" % PATH)
     t = FORM.sub('about:blank', t)
+    # site-root files (fonts, the map library) come from this copy, not the live site's root
+    for q in ('"', "'", '('):
+        t = t.replace(q + '/vendor/', q + PATH + 'vendor/')
     for key in ('ceh1', 'b2c3', 'ceh-theme'):   # same host as the live site, so keep saved choices apart
         t = t.replace("'%s'" % key, "'test-%s'" % key)
     return t
