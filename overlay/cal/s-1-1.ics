@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-1-lit7d9d3a-20261231@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Vigil Mass: Solemnity of Mary\, Mother of God at St. Michael
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T180000
@@ -37,7 +37,7 @@ DESCRIPTION:Vigil Mass for Solemnity of Mary\, Mother of God.\nEnd time n
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-litbf90e6-20270106@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Epiphany Mass at St. Michael
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
@@ -49,7 +49,7 @@ DESCRIPTION:Feast of the Epiphany.\nEnd time not printed\, so it is set t
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-lit6b6be3-20270120@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Sacrament of Confirmation
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -61,7 +61,7 @@ DESCRIPTION:Confirmation candidates\; time and church not printed.\nNo ti
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-dea876fae-20270122@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Boys Volleyball Registration Deadline
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -73,7 +73,7 @@ DESCRIPTION:Registration closes\; sign up online.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-fel1ca5cf-20270128@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Young Adult Social
 DTSTART;TZID=America/New_York:20270128T191500
 DTEND;TZID=America/New_York:20270128T201500
@@ -85,7 +85,7 @@ DESCRIPTION:Ages 18-35\; at Third Eye Brewing.\nEnd time not printed\, so
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-litd6733d-20270210@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Ash Wednesday
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -97,7 +97,7 @@ DESCRIPTION:Ash Wednesday\; schedule not printed.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-fela8567f-20270212@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Fish Fry
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -109,7 +109,7 @@ DESCRIPTION:Parish fish fry.\nNo time printed.\nSource: Carlo Acutis fami
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve21d1d4-20261229@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Fr. Tom DiFolco Bible Study at St. Michael
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T130000
@@ -123,7 +123,7 @@ DESCRIPTION:Weekly Bible study.\nEnd time not printed\, so it is set to 1
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve92d670-20261226@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Men's Bible Study at St. Michael
 DTSTART;TZID=America/New_York:20261226T073000
 DTEND;TZID=America/New_York:20261226T083000
@@ -137,7 +137,7 @@ DESCRIPTION:Weekly men's Bible study.\nEnd time not printed\, so it is se
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve72cd12-20261226@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Women of the Word at St. Michael
 DTSTART;TZID=America/New_York:20261226T094500
 DTEND;TZID=America/New_York:20261226T104500
@@ -151,7 +151,7 @@ DESCRIPTION:Weekly women's Bible study.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-adobd3f66-20261228@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Exposition of the Blessed Sacrament at St. Michael
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T190000
@@ -164,7 +164,7 @@ DESCRIPTION:Weekly Eucharistic exposition.\nEnd time not printed\, so it
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-cone0bb49-20261230@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T183000
@@ -177,7 +177,7 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-con9c3d9e-20261226@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Confession at St. Michael
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T170000
@@ -190,7 +190,7 @@ DESCRIPTION:Weekly confession.\nEnd time not printed\, so it is set to 30
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve1946de-20261225@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Rosary at St. Michael
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T100000
@@ -203,7 +203,7 @@ DESCRIPTION:Weekly rosary.\nEnd time not printed\, so it is set to 1 hour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-fel4341ee-20270107@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Women Together at St. Michael
 DTSTART;TZID=America/New_York:20270107T091500
 DTEND;TZID=America/New_York:20270107T101500
@@ -217,7 +217,7 @@ DESCRIPTION:Monthly gathering for women.\nEnd time not printed\, so it is
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve93260a-20270104@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Exodus: Called to Freedom Bible Study
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T200000
@@ -230,7 +230,7 @@ DESCRIPTION:Starts Jan 4\; video and discussion series.\nSource: Carlo Ac
 END:VEVENT
 BEGIN:VEVENT
 UID:S-1-eve340380-20270107@bulletin-to-calendar
-DTSTAMP:20261225T011456Z
+DTSTAMP:20261225T012329Z
 SUMMARY:Exodus: Called to Freedom Bible Study
 DTSTART;TZID=America/New_York:20270107T091500
 DTEND;TZID=America/New_York:20270107T110000
