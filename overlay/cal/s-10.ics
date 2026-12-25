@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S-10-litbb522f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Mass at St. Monica-St. George
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T110000
@@ -39,7 +39,7 @@ DESCRIPTION:Holy day Mass\; intention for Benefactors of Catholic Bearcat
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-eved23595-20270103@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Good Shepherd & the Child Book Study at Annunciation
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
@@ -52,7 +52,7 @@ DESCRIPTION:Following 9am Mass\; books provided\; childcare available.\nN
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-eve00b602-20270207@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Good Shepherd & the Child Book Study at Annunciation
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -65,7 +65,7 @@ DESCRIPTION:Following 9am Mass\; books provided\; childcare available.\nN
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-you50bb4f-20270101@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:SEEK 2027
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -77,7 +77,7 @@ DESCRIPTION:Jan 1-5\; register at seek.focus.org.\nNo time printed.\nSour
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-lit15009d-20261226@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T100000
@@ -90,7 +90,7 @@ DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-litad1f9b-20270102@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T100000
@@ -103,7 +103,7 @@ DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-lit75271a-20270109@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T100000
@@ -116,7 +116,7 @@ DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-lit816371-20270116@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T100000
@@ -129,7 +129,7 @@ DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-litd45264-20270123@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
 DTSTART;TZID=America/New_York:20270123T090000
 DTEND;TZID=America/New_York:20270123T100000
@@ -142,7 +142,7 @@ DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-lit05ea94-20270130@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
 DTSTART;TZID=America/New_York:20270130T090000
 DTEND;TZID=America/New_York:20270130T100000
@@ -155,7 +155,7 @@ DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-lita9e287-20270206@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
 DTSTART;TZID=America/New_York:20270206T090000
 DTEND;TZID=America/New_York:20270206T100000
@@ -168,7 +168,7 @@ DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-lit263ee7-20270213@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
 DTSTART;TZID=America/New_York:20270213T090000
 DTEND;TZID=America/New_York:20270213T100000
@@ -181,7 +181,7 @@ DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-lit9e0b2f-20270220@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Saturday Pro-Life Rosary Procession at Holy Name
 DTSTART;TZID=America/New_York:20270220T090000
 DTEND;TZID=America/New_York:20270220T100000
@@ -194,7 +194,7 @@ DESCRIPTION:Gather at 9:00 a.m. every Saturday at Holy Name Church on Aub
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-adoa3e198-20261229@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Eucharistic Adoration at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T183000
@@ -208,7 +208,7 @@ DESCRIPTION:Regular weekly adoration hours.\nSource: Uptown Catholic fami
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-ado2b7e33-20261230@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Eucharistic Adoration at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261230T083000
 DTEND;TZID=America/New_York:20261230T120000
@@ -222,7 +222,7 @@ DESCRIPTION:Regular weekly adoration hours.\nSource: Uptown Catholic fami
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-ado8bef0f-20261231@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Eucharistic Adoration at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T183000
@@ -236,7 +236,7 @@ DESCRIPTION:Regular weekly adoration hours.\nSource: Uptown Catholic fami
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-conca066e-20261229@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Confession at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T183000
@@ -250,7 +250,7 @@ DESCRIPTION:Regular weekly confession.\nSource: Uptown Catholic family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-con03d203-20261230@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Confession at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261230T083000
 DTEND;TZID=America/New_York:20261230T093000
@@ -264,7 +264,7 @@ DESCRIPTION:Regular weekly confession.\nSource: Uptown Catholic family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-conf18454-20261226@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Confession at St. Monica-St. George
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T110000
@@ -278,7 +278,7 @@ DESCRIPTION:Regular weekly confession.\nSource: Uptown Catholic family bu
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-conbbfff8-20261227@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Confession at Annunciation
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T103000
@@ -291,7 +291,7 @@ DESCRIPTION:Regular weekly confession.\nEnd time not printed\, so it is s
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-eve379cf5-20261230@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:Rosary at Annunciation
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T190000
@@ -306,7 +306,7 @@ DESCRIPTION:Pray for Church\, community\, and world.\nEnd time not printe
 END:VEVENT
 BEGIN:VEVENT
 UID:S-10-eved91ac9-20261231@bulletin-to-calendar
-DTSTAMP:20261225T012718Z
+DTSTAMP:20261225T015637Z
 SUMMARY:ICC Foundations
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101

@@ -1,0 +1,2 @@
+Built files from bulletin-to-calendar main 85c92f31 plus PRs 119 (9158c32d, with review fixes 152), 120, 124 (with 155), 126, 127, 141 (visitor accounts, with 153), 154 and 158.
+Laid over the live copy by overlay.py. Church, town, diocese, Lent pages and data/search.json keep the data of 85c92f31 until rebuilt; the hub follows live.
